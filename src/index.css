@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+::selection {
+  background-color: #5EEAD4;
+  color: #0B0E14;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #1F2630 #0B0E14;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0B0E14;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #1F2630;
+  border-radius: 6px;
+}
+
+/* Textura sutil tipo "grid de datos" en el fondo */
+.data-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(255,255,255,0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255,255,255,0.025) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Foco visible accesible, consistente con el acento teal */
+:focus-visible {
+  outline: 2px solid #5EEAD4;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.text-glow {
+  text-shadow: 0 0 24px rgba(94, 234, 212, 0.35);
+}
+
+@keyframes flowRight {
+  0% { stroke-dashoffset: 24; }
+  100% { stroke-dashoffset: 0; }
+}
+.pipeline-flow {
+  stroke-dasharray: 6 6;
+  animation: flowRight 1.2s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pipeline-flow {
+    animation: none;
+  }
+}
