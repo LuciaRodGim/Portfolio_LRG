@@ -109,7 +109,7 @@ const content = {
           company: "TuBaño",
           period: "Mar 2025 – Sep 2025",
           bullets: [
-            "Atención a clientes angloparlantes y gestión/digitalización de documentación administrativa.",
+            "Atención a clientes angloparlantes y gestión/dialización de documentación administrativa.",
           ],
         },
       ],
@@ -180,7 +180,7 @@ const content = {
       email: "luciarodriguezgimenez03@gmail.com",
       phone: "+34 684 34 56 64",
       linkedin: "linkedin.com/in/lucia-rod-gim",
-      github: "github.com/lucia-rod03",
+      github: "https://github.com/LuciaRodGim",
       languages:
         "Español (nativo) · Inglés (B1 intermedio) · Valenciano (básico)",
       extra: "Permiso de conducir B · Vehículo propio · Alicante",
